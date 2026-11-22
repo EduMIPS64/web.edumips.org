@@ -2,6 +2,15 @@
   "current": "bc3df7109d624d2639ddb3580d41f07d7f16c457",
   "versions": [
     {
+      "sha": "c5caa0bb1ed280d61fd95683d611464492c0051a",
+      "shortsha": "c5caa0b",
+      "seq": 2619,
+      "build": "1.4.0-390-gc5caa0bb",
+      "targetRelease": "1.4.1",
+      "pushedAt": "2026-11-22T10:21:51Z",
+      "promoted": false
+    },
+    {
       "sha": "f93f77bf13dbfa6da64e727d485f59fc6d2c69e1",
       "shortsha": "f93f77b",
       "seq": 2618,
