@@ -2,6 +2,15 @@
   "current": "bc3df7109d624d2639ddb3580d41f07d7f16c457",
   "versions": [
     {
+      "sha": "8889c0abc503d771ebe32e35b601869878d76e90",
+      "shortsha": "8889c0a",
+      "seq": 2650,
+      "build": "1.4.0-421-g8889c0ab",
+      "targetRelease": "1.4.1",
+      "pushedAt": "2026-12-18T11:03:45Z",
+      "promoted": false
+    },
+    {
       "sha": "b7c2e4b8bbbdcd9ccf2b920246895411019c1ba8",
       "shortsha": "b7c2e4b",
       "seq": 2649,
@@ -260,15 +269,6 @@
       "build": "1.4.0-392-g5f1f5641",
       "targetRelease": "1.4.1",
       "pushedAt": "2026-11-27T03:06:38Z",
-      "promoted": false
-    },
-    {
-      "sha": "2c1f90da470b0a308a24622c2ec7aee62e1b0d4e",
-      "shortsha": "2c1f90d",
-      "seq": 2620,
-      "build": "1.4.0-391-g2c1f90da",
-      "targetRelease": "1.4.1",
-      "pushedAt": "2026-11-23T02:38:13Z",
       "promoted": false
     },
     {
